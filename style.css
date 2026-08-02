@@ -1,0 +1,91 @@
+body {
+    font-family: Karla, sans-serif;
+    background-color: #1F2937;
+    color: #F9FAFB;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 20px;
+    box-sizing: border-box;
+}
+
+#main-container {
+    width: min(100%, 700px);
+    box-sizing: border-box;
+}
+
+h1 {
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    margin: 0 0 0 20px;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+#title {
+    margin-top: 0;
+}
+
+#green-title {
+    color: #0fe69e;
+}
+
+#description {
+    color: #D5D4D8;
+    display: block;
+    text-align: center;
+    margin: 15px 0 20px 20px;
+}
+
+button {
+    margin: 30px 0 15px 20px;
+    padding: 10px 15px;
+    background-color: #0cb27b;
+    border: none;
+    border-radius: 5px;
+    color: #e4edf7;
+    font-size: clamp(0.95rem, 2vw, 1rem);
+}
+
+#line {
+    border: none;
+    border-radius: 1px;
+    background-color: #2F3E53;
+    width: calc(100% - 40px);
+    height: 1px;
+    margin: 20px 20px 40px 20px;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+#first-password,
+#second-password {
+    background-color: #2F3E53;
+    width: min(100%, 211px);
+    height: 39px;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-family: Karla, sans-serif;
+    color: #0fe69e;
+    cursor: pointer;
+}
+
+#footer {
+    color: #D5D4D8;
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    text-align: center;
+    font-family: Karla, sans-serif;
+}
+
+#btn-container {
+    display: flex;
+    justify-content: center;
+}

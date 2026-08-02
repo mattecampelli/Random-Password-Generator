@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <link rel="stylesheet" href="style.css">
+            <script src="index.js" defer></script>
+        </head>
+        <body>
+            <div id="main-container">
+                <h1 id="title">Generate a</h1>
+                <h1 id="green-title">random password</h1>
+                <p id="description">Never use an insecure password again</p>
+                <div id="btn-container">
+                    <button id="noSymbols-btn" onclick="noSymbols()">Without Symbols</button>
+                    <button id="noNumbers-btn" onclick="noNumbers()">Without Numbers</button>
+                    <button id="generate-btn" onclick="generate()">Generate password</button>
+                </div>
+                <div id="line"></div>
+                <div id="container">
+                    <button id="first-password" onclick="copyFirstPass()"></button>
+                    <button id="second-password" onclick="copySecondPass()"></button>
+                </div>
+                <p id="footer">Click on a password to copy it!</p>
+            </div>
+        </body>
+    </html>
+
+    
